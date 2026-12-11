@@ -1,0 +1,61 @@
+{
+  "fps": 12,
+  "clips": [
+    {
+      "id": "enter",
+      "source": "Animating_Malaysian_wedding_door…_daafc768_1080p.mp4",
+      "duration": 8.96,
+      "frames": 109,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "garden",
+      "source": "Animate_Malaysian_wedding_scene_…_125017d5_1080p.mp4",
+      "duration": 6.976,
+      "frames": 85,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "venue",
+      "source": "Animating_wedding_scene_video_asset_1b7aa813_1080p.mp4",
+      "duration": 6.976,
+      "frames": 85,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "memories",
+      "source": "Animating_wedding_venue_memory_a…_65809a69_1080p.mp4",
+      "duration": 6.976,
+      "frames": 85,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "wishes",
+      "source": "Animate_wedding_scene_video_asset_91ff85d5_1080p.mp4",
+      "duration": 6.976,
+      "frames": 85,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "table",
+      "source": "Camera_tracking_gold_wish_thread_467ed78f_1080p.mp4",
+      "duration": 6.976,
+      "frames": 85,
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "blessing",
+      "source": "Animate_Malaysian_wedding_scene_…_fb09e9cd_1080p.mp4",
+      "duration": 8.96,
+      "frames": 109,
+      "width": 540,
+      "height": 960
+    }
+  ]
+}
